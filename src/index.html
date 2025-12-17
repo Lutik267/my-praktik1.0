@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Лицей №24 им. А.В. Корявина</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header__logo">
+    <img src="/src/icons/Лого.png" alt="Логотип" class="logo__image">
+    <span class="logo__text">Лицей №24 им. А.В. Корявина</span>
+  </div>
+
+  <button class="burger" aria-label="Меню">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="header__nav">
+    <ul class="nav__list">
+      <li class="nav__item"><a href="index.html" class="nav__link">О лицее</a></li>
+      <li class="nav__item"><a href="index.html" class="nav__link">Новости</a></li>
+      <li class="nav__item"><a href="index.html" class="nav__link">Галерея</a></li>
+      <li class="nav__item"><a href="index.html" class="nav__link">Расписание</a></li>
+      <li class="nav__item"><a href="index.html" class="nav__link">Контакты</a></li>
+      <li class="nav__item"><a href="profile.html" class="nav__link">Профиль</a></li>
+      <li class="nav__item"><a href="#" class="nav__link">Вход</a></li>
+    </ul>
+  </nav>
+  <div class="overlay"></div>
+</header>
+
+    <nav class="header__nav">
+  <ul class="nav__list">
+    <li class="nav__item"><a href="index.html" class="nav__link">О лицее</a></li>
+    <li class="nav__item"><a href="index.html" class="nav__link">Новости</a></li>
+    <li class="nav__item"><a href="index.html" class="nav__link">Галерея</a></li>
+    <li class="nav__item"><a href="index.html" class="nav__link">Расписание</a></li>
+    <li class="nav__item"><a href="index.html" class="nav__link">Контакты</a></li>
+    <li class="nav__item"><a href="profile.html" class="nav__link">Профиль</a></li>
+    <li class="nav__item"><a href="login.html" class="nav__link">Вход</a></li>
+  </ul>
+</nav>
+  </header>
+
+  <main class="main">
+    <section class="welcome">
+      <h1 class="welcome__title">Добро пожаловать в Лицей №24!</h1>
+      <p class="welcome__subtitle">Современное образование, традиции, успехи и развитие для каждого ученика.</p>
+    </section>
+
+    <section class="about">
+      <h2 class="about__title">О лицее</h2>
+      <div class="about__content">
+        <p>Лицей №24 имени Героя Советского Союза А.В. Корявина — современное образовательное учреждение с богатой историей и традициями. Мы гордимся нашими выпускниками и достижениями в учебе, спорте и творчестве.</p>
+        <ul>
+          <li><strong>Миссия:</strong> развитие личности, воспитание патриотизма и стремления к знаниям.</li>
+          <li><strong>Достижения:</strong> победы в олимпиадах, спортивных соревнованиях, творческих конкурсах.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="news">
+      <h2 class="news__title">Новости и события</h2>
+
+      <article class="news__item">
+        <time class="news__date">01.07.2025</time>
+        <h3 class="news__heading">Начало летних каникул!</h3>
+        <p class="news__text">Поздравляем всех учеников и учителей с окончанием учебного года! Желаем отличного отдыха и ярких впечатлений летом.</p>
+      </article>
+
+      <article class="news__item">
+        <time class="news__date">15.06.2025</time>
+        <h3 class="news__heading">Выпускной вечер</h3>
+        <p class="news__text">В лицее прошёл торжественный выпускной для 11-х классов. Поздравляем выпускников и желаем успехов!</p>
+      </article>
+    </section>
+
+    <section class="gallery">
+      <h2 class="gallery__title">Галерея</h2>
+      <div class="gallery__grid">
+        <figure class="gallery__item">
+          <img src="/src/img/фото 1.png" alt="Студент с книгами" class="gallery__image">
+        </figure>
+        <figure class="gallery__item">
+          <img src="/src/img/фото 2.png" alt="Горы и звезды" class="gallery__image">
+        </figure>
+        <figure class="gallery__item">
+          <img src="/src/img/фото 3.png" alt="Кофе и планы" class="gallery__image">
+        </figure>
+        <figure class="gallery__item">
+          <img src="/src/img/фото 4.png" alt="Работа за ноутбуком" class="gallery__image">
+        </figure>
+        <figure class="gallery__item">
+          <img src="/src/img/фото 5.png" alt="Портрет мужчины" class="gallery__image">
+        </figure>
+        <figure class="gallery__item">
+          <img src="/src/img/фото 6.png" alt="Млечный путь" class="gallery__image">
+        </figure>
+      </div>
+    </section>
+
+    <section class="schedule">
+      <h2 class="schedule__title">Расписание уроков</h2>
+      <div class="schedule__table-wrapper">
+        <table class="schedule__table">
+          <thead>
+            <tr>
+              <th>Время</th>
+              <th>Понедельник</th>
+              <th>Вторник</th>
+              <th>Среда</th>
+              <th>Четверг</th>
+              <th>Пятница</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>8:30 – 9:15</td>
+              <td>Математика</td>
+              <td>Русский язык</td>
+              <td>Литература</td>
+              <td>История</td>
+              <td>Физика</td>
+            </tr>
+            <tr>
+              <td>9:25 – 10:10</td>
+              <td>Английский</td>
+              <td>Математика</td>
+              <td>Биология</td>
+              <td>География</td>
+              <td>Информатика</td>
+            </tr>
+            <tr>
+              <td>10:30 – 11:15</td>
+              <td>Физкультура</td>
+              <td>Химия</td>
+              <td>Математика</td>
+              <td>Русский язык</td>
+              <td>Литература</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="contact__wrapper">
+        <div class="contact__info">
+          <h2 class="contact__title">Контакты</h2>
+          <p>Телефон: <a href="tel:+71234567890">+7 (123) 456-78-90</a></p>
+          <p>Email: <a href="mailto:info@licei24.ru">info@licei24.ru</a></p>
+          <p>Адрес: г. Москва, ул. Школьная, д. 1</p>
+          <p><a href="#">Показать на карте</a></p>
+        </div>
+
+        <form class="contact__form" action="#" method="POST">
+          <div class="form-group">
+            <label for="name">Ваше имя</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Ваш e-mail</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="form__submit">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+<section class="map-section">
+  <h2 class="map-section__title">Как нас найти</h2>
+  <div class="map-container">
+    <iframe
+      src="https://maps.app.goo.gl/F2ZHSQYK5xpLRz9Z7"
+      width="100%"
+      height="400"
+      style="border:0; border-radius:border-radius"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+  </div>
+</section>
+
+  <footer class="footer">
+    <div class="footer__content">
+      <p>2025 Лицей №24 имени Героя Советского Союза А.В. Корявина</p>
+      <div class="footer__links">
+        <a href="#">О нас</a>
+        <a href="#">Карта сайта</a>
+        <a href="#">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
